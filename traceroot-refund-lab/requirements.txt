@@ -1,0 +1,5 @@
+openai-agents>=0.26
+traceroot>=0.1.2
+openinference-instrumentation-openai-agents>=1.6
+python-dotenv>=1.0
+pydantic>=2.0

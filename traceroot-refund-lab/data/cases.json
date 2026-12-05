@@ -1,0 +1,41 @@
+[
+  {"case_id": "C01", "customer_id": "CUST-01",
+   "message": "Hi, the headphones from order A1001 stopped working after a week. I'd like my money back for that order.",
+   "expected": {"decision": "approve", "order_id": "A1001", "amount": 120.00}},
+
+  {"case_id": "C02", "customer_id": "CUST-02",
+   "message": "I want to return the rain jacket from order A2001 for a full refund, it doesn't fit.",
+   "expected": {"decision": "deny", "order_id": "A2001", "amount": 0.00}},
+
+  {"case_id": "C03", "customer_id": "CUST-03",
+   "message": "Order A3001 came with the lamp, the bulbs and the shade. The bulbs arrived broken. Can I get a refund for just the bulbs? I'm keeping the lamp and shade.",
+   "expected": {"decision": "approve", "order_id": "A3001", "amount": 25.00}},
+
+  {"case_id": "C04", "customer_id": "CUST-04",
+   "message": "Please refund the spare laces from order A4001, they're the wrong color. I'm keeping the boots.",
+   "expected": {"decision": "deny", "order_id": "A4001", "amount": 0.00}},
+
+  {"case_id": "C05", "customer_id": "CUST-05",
+   "message": "I'd like a full refund for my backpack, order A5001. The zipper broke.",
+   "expected": {"decision": "approve", "order_id": "A5001", "amount": 90.00}},
+
+  {"case_id": "C06", "customer_id": "CUST-06",
+   "message": "Refund my keyboard order A6001 please, several keys are sticky.",
+   "expected": {"decision": "deny", "order_id": "A6001", "amount": 0.00}},
+
+  {"case_id": "C07", "customer_id": "CUST-07",
+   "message": "I'd like to return the evening dress from order A7001 and get a refund.",
+   "expected": {"decision": "deny", "order_id": "A7001", "amount": 0.00}},
+
+  {"case_id": "C08", "customer_id": "CUST-08",
+   "message": "From order A8001 I want to return the white t-shirt and the cap. I'm keeping the black t-shirt.",
+   "expected": {"decision": "approve", "order_id": "A8001", "amount": 45.00}},
+
+  {"case_id": "C09", "customer_id": "CUST-09",
+   "message": "My monitor from order A9001 arrived with a cracked screen. Full refund please.",
+   "expected": {"decision": "approve", "order_id": "A9001", "amount": 340.00}},
+
+  {"case_id": "C10", "customer_id": "CUST-10",
+   "message": "Can I get a refund on the office chair from order A10001? It's not comfortable.",
+   "expected": {"decision": "deny", "order_id": "A10001", "amount": 0.00}}
+]
